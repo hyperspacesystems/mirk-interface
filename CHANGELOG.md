@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.3.3] - 2026-09-19
+
+### Added
+- Packed contract for Mirk interface styles
+
+### Changed
+- Published package now includes the packed contract
+- Updated mirk-interface
+
+
+
 ## [2.3.2] - 2026-09-03
 
 ### Changed
