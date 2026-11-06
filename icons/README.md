@@ -131,6 +131,12 @@ npm run browser    # preview all icons in a local HTML file
 
 ---
 
+## Action Registry
+
+`actions.json` maps common SaaS actions across categories to icon names in `svg/`, with `synonyms`, `alternates`, `note` and optional `proposedIcon` holes when a new glyph needs to be drawn on the 24×24 2-unit pixel grid. Run `npm run registry` to start `server.js` on port `4747`, which serves the searchable `registry.html` app, live `svg/` listings at `/api/icons`, and parent Departure Mono fonts at `/fonts/*` (`.npmignore` excludes `actions.json`, `server.js` and `registry.html` from the published package, while `.gitignore` reserves `index.html` and `icons.html` as generated).
+
+---
+
 ## Links
 
 - [Website](https://pixelarticons.com)
