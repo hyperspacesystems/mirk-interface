@@ -30,5 +30,7 @@
 
 ## [Unreleased]
 
+## [2.3.4] - 2026-11-28
+
 ### Changed
 - License: relicensed to MIT-0 (MIT No Attribution). Same rights, attribution no longer required for our code; bundled fonts and the Pixelarticons icon set keep their own licenses.
