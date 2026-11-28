@@ -6,7 +6,7 @@ distills those finalized styles into **semantic BEM classes** (`mirk-button`,
 `mirk-button--round`) living in the `components` cascade layer, fully overridable
 by utilities, working with or without Tailwind, no build step.
 
-> Positioning: **DaisyUI ergonomics, native form internals, malleable-HTML safe, no build step required.**
+> Positioning: **DaisyUI ergonomics, native form internals, safe for HTML file apps, no build step required.**
 
 The visuals are locked. This document specifies the **class structure**, not new
 design. Per-component pixel values get lifted verbatim from the current showcase
@@ -54,7 +54,7 @@ override story holds.
 
 ### B. `outerHTML` must round-trip the current state
 
-mirk targets malleable HTML (Hyperclay): a file edits its own DOM and saves
+mirk targets HTML file apps (Hyperclay): a file edits its own DOM and saves
 itself back. The hard rule:
 
 > `document.documentElement.outerHTML` reproduces every component's current
@@ -437,7 +437,7 @@ the field takes on any progressive feature, enhance where supported, never break
 ## 6. When you DO write JS: delegate, never `init()`
 
 The six components that native CSS can't finish (decision 0014) each need a few
-lines. They share one rule that serves malleable HTML directly: **the markup
+lines. They share one rule that serves HTML file apps directly: **the markup
 carries the initial state, delegation carries the transitions.**
 
 A per-element `init()` breaks the moment new markup appears, an injected fragment,
